@@ -1,0 +1,218 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "admin123"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "1",
+      "name": "Dolo 650",
+      "brand": "Micro Labs",
+      "category": "Pain Relief",
+      "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600",
+      "description": "Paracetamol tablets commonly used for temporary relief of fever and mild to moderate pain.",
+      "dosageForm": "Tablet",
+      "strength": "650 mg",
+      "manufacturer": "Micro Labs Limited",
+      "expiryDate": "2027-12-31",
+      "price": 30,
+      "stock": 120,
+      "currency": "INR",
+      "rating": 4.8,
+      "highlight": "Fever Relief",
+      "features": [
+        "Tablet form",
+        "650 mg strength",
+        "Pack of 15 tablets"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Crocin Advance",
+      "brand": "Crocin",
+      "category": "Pain Relief",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrCSN8k0iZ2Gti7wWEyAJrnaygQMv8pS9neMbwFSdxNg&s=10",
+      "description": "Paracetamol-based medicine used for temporary relief of pain and fever.",
+      "dosageForm": "Tablet",
+      "strength": "500 mg",
+      "manufacturer": "Haleon",
+      "expiryDate": "2027-10-31",
+      "price": 25,
+      "stock": 90,
+      "currency": "INR",
+      "rating": 4.6,
+      "highlight": "Pain Relief",
+      "features": [
+        "Tablet form",
+        "500 mg strength",
+        "Pack of 15 tablets"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Limcee Vitamin C",
+      "brand": "Abbott",
+      "category": "Vitamins",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUZCxERn942hp1-XznKJNLcrbhzZZTHyDvfyjpv7Sk6Q&s=10",
+      "description": "Vitamin C supplement product for nutritional support.",
+      "dosageForm": "Chewable Tablet",
+      "strength": "500 mg",
+      "manufacturer": "Abbott",
+      "expiryDate": "2027-08-31",
+      "price": 35,
+      "stock": 75,
+      "currency": "INR",
+      "rating": 4.7,
+      "highlight": "Vitamin Supplement",
+      "features": [
+        "Chewable tablet",
+        "500 mg strength",
+        "Orange flavour"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Cetirizine",
+      "brand": "Cipla",
+      "category": "Allergy",
+      "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600",
+      "description": "Antihistamine medicine used to relieve allergy symptoms such as sneezing and itching.",
+      "dosageForm": "Tablet",
+      "strength": "10 mg",
+      "manufacturer": "Cipla Limited",
+      "expiryDate": "2027-09-30",
+      "price": 20,
+      "stock": 100,
+      "currency": "INR",
+      "rating": 4.5,
+      "highlight": "Allergy Care",
+      "features": [
+        "Tablet form",
+        "10 mg strength",
+        "Pack of 10 tablets"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Digene Antacid",
+      "brand": "Abbott",
+      "category": "Digestive Health",
+      "image": "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=600",
+      "description": "Antacid product used for relief from acidity and indigestion symptoms.",
+      "dosageForm": "Tablet",
+      "strength": "As labelled",
+      "manufacturer": "Abbott",
+      "expiryDate": "2027-11-30",
+      "price": 30,
+      "stock": 65,
+      "currency": "INR",
+      "rating": 4.6,
+      "highlight": "Digestive Care",
+      "features": [
+        "Chewable tablet",
+        "Mint flavour",
+        "Pack of 15 tablets"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Benadryl Cough Syrup",
+      "brand": "Benadryl",
+      "category": "Cough and Cold",
+      "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=600",
+      "description": "Cough syrup product. Check the specific formulation and label before use.",
+      "dosageForm": "Syrup",
+      "strength": "As labelled",
+      "manufacturer": "Johnson & Johnson",
+      "expiryDate": "2027-07-31",
+      "price": 120,
+      "stock": 40,
+      "currency": "INR",
+      "rating": 4.5,
+      "highlight": "Cough Care",
+      "features": [
+        "Syrup form",
+        "Bottle packaging",
+        "Check formulation label"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "ORS Powder",
+      "brand": "Electral",
+      "category": "Hydration",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYL0R2zfb-h72nErOObF89U9n1st4wwvJ6D-ZMNdxoRw&s=10",
+      "description": "Oral rehydration salts product used to help replace fluids and electrolytes.",
+      "dosageForm": "Powder",
+      "strength": "As labelled",
+      "manufacturer": "FDC Limited",
+      "expiryDate": "2027-06-30",
+      "price": 22,
+      "stock": 85,
+      "currency": "INR",
+      "rating": 4.7,
+      "highlight": "Hydration Support",
+      "features": [
+        "Powder form",
+        "Single sachet",
+        "Mix as directed on pack"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Vicks VapoRub",
+      "brand": "Vicks",
+      "category": "Personal Care",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkXRUFNKD0Cmfs_JwNBLGeC-owL41q8OF4lLFx6OVAOw&s",
+      "description": "Topical vapour rub product used for temporary relief of cold-related discomfort.",
+      "dosageForm": "Ointment",
+      "strength": "As labelled",
+      "manufacturer": "Procter & Gamble",
+      "expiryDate": "2027-04-30",
+      "price": 75,
+      "stock": 45,
+      "currency": "INR",
+      "rating": 4.8,
+      "highlight": "Cold Care",
+      "features": [
+        "Topical application",
+        "Jar packaging",
+        "External use only"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Becosules Capsules",
+      "brand": "Pfizer",
+      "category": "Vitamins",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStEGY19zH6UQBTrz1hAmLQtt5o2QF98f8k8_OjXdrq1Q&s=10",
+      "description": "Vitamin B-complex supplement product.",
+      "dosageForm": "Capsule",
+      "strength": "As labelled",
+      "manufacturer": "Pfizer",
+      "expiryDate": "2027-03-31",
+      "price": 45,
+      "stock": 70,
+      "currency": "INR",
+      "rating": 4.7,
+      "highlight": "Vitamin B Complex",
+      "features": [
+        "Capsule form",
+        "Vitamin supplement",
+        "Packaged capsules"
+      ]
+    },
+    {
+      "name": "Naproxen",
+      "brand": "Casdom-NP 500",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaHJLm_jol23rx6a9Z-4njIsUYy612TfQvr5-9OonP2w&s=10",
+      "description": "Prevent Migraine",
+      "id": "DsM_BLjRXu0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
