@@ -1,2 +1,17 @@
-node_modules
+# Python virtual environments & bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & secrets (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+
+# OS & Node leftovers
 .DS_Store
+node_modules/
