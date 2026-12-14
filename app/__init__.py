@@ -1,1 +1,0 @@
-# PharmaCare FastAPI Backend

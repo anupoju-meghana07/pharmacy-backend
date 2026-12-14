@@ -1,17 +1,6 @@
-# Python virtual environments & bytecode
-venv/
-.venv/
-env/
-__pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
-
-# Environment variables & secrets (keep .env.example tracked)
-.env
-.env.local
-.env.*.local
-
-# OS & Node leftovers
+node_modules
 .DS_Store
-node_modules/
+.env
+venv
+__pycache__
+.pytest_cache
